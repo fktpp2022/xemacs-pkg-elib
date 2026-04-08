@@ -1,0 +1,19 @@
+(elib
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority high
+   category CATEGORY
+   dump nil
+   description "Portable Emacs Lisp utilities library."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (avltree bintree cookie dll elib-node queue-f queue-m read stack-f stack-m string)
+   requires (REQUIRES)
+   type single
+))
